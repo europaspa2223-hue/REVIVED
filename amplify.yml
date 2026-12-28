@@ -7,6 +7,12 @@ frontend:
         - unzip -oq revived-part-1.zip -d public
         - unzip -oq revived-part-2.zip -d public
         - unzip -oq revived-part-3.zip -d public
+        - unzip -oq revived-part-4.zip -d public
+        - unzip -oq revived-part-5.zip -d public
+        - unzip -oq revived-part-6.zip -d public
+        - unzip -oq revived-part-7.zip -d public
+        - unzip -oq revived-part-8.zip -d public
+        - unzip -oq revived-part-9.zip -d public
   artifacts:
     baseDirectory: public
     files:
