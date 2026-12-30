@@ -17,6 +17,7 @@ frontend:
         - unzip -oq revived-part-11.zip -d public
         - unzip -oq revived-part-12.zip -d public
         - unzip -oq revived-part-13.zip -d public
+        - unzip -oq revived-part-14.zip -d public
         - cat revived-v34-model-01.bin revived-v34-model-02.bin revived-v34-model-03.bin revived-v34-model-04.bin revived-v34-model-05.bin revived-v34-model-06.bin > public/assets/local-speech-v34/english-model.tar.gz
   artifacts:
     baseDirectory: public
